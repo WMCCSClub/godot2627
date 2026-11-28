@@ -58,7 +58,7 @@ func _check_port(port_input: LineEdit) -> int:
 
 
 func _on_check_ip_addr_pressed() -> void:
-	var ip := NetworkHandler.find_lan_IPv4()
+	var ip :String= NetworkHandler.find_lan_IPv4()
 	if ip == "":
 		$AfterServer/CheckIPAddr/Warning.text = "cant find ip"
 	else:
