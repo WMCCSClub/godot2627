@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ca8n48p02mrhh"]
 
 [ext_resource type="Script" uid="uid://cyiv53w2mbe7h" path="res://scenes/player_ui/multiplayer_ui.gd" id="1_csv70"]
+[ext_resource type="PackedScene" uid="uid://dadlkx6yrhkht" path="res://scenes/player_ui/in_game_ui.tscn" id="2_tmvvw"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=853525784]
 editor_description = "Container for 2d element in 3d node."
@@ -268,6 +269,9 @@ offset_top = -23.0
 grow_horizontal = 0
 grow_vertical = 0
 text = "Press \"Esc\" to free mouse"
+
+[node name="InGameUi" parent="." unique_id=603228406 instance=ExtResource("2_tmvvw")]
+mouse_filter = 2
 
 [connection signal="pressed" from="MultiplayerUI/ServerOrClient/HBoxContainer/Server" to="MultiplayerUI" method="_on_server_pressed"]
 [connection signal="pressed" from="MultiplayerUI/ServerOrClient/HBoxContainer/Client" to="MultiplayerUI" method="_on_client_pressed"]
