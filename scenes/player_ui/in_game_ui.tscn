@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://dadlkx6yrhkht"]
+
+[ext_resource type="PackedScene" uid="uid://biljev6p2jivc" path="res://scenes/player_ui/pop_up_menu.tscn" id="1_kymoq"]
+[ext_resource type="Script" uid="uid://6er8xremdhd0" path="res://scenes/player_ui/pop_up_menu_manager.gd" id="2_4fhx2"]
+[ext_resource type="Texture2D" uid="uid://caiadn8hvlv3x" path="res://Image/black_background.png" id="2_mvlwe"]
+[ext_resource type="Texture2D" uid="uid://c3rvgdqp1v33m" path="res://Image/save_game.png" id="3_dduil"]
+
+[node name="InGameUi" type="Control" unique_id=603228406]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 1.0
+offset_right = 2.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopUpMenu" parent="." unique_id=1723957448 node_paths=PackedStringArray("menu_screen") instance=ExtResource("1_kymoq")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -2.0
+offset_right = 0.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("2_4fhx2")
+menu_screen = NodePath("BaseMenuScreenContainer")
+
+[node name="BaseMenuScreenContainer" type="VBoxContainer" parent="PopUpMenu" unique_id=1943331327]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_constants/separation = 30
+
+[node name="BaseMenuScreen" type="MarginContainer" parent="PopUpMenu/BaseMenuScreenContainer" unique_id=331445022]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="NinePatchRect" type="NinePatchRect" parent="PopUpMenu/BaseMenuScreenContainer/BaseMenuScreen" unique_id=1186773420]
+custom_minimum_size = Vector2(500, 300)
+layout_mode = 2
+texture = ExtResource("2_mvlwe")
+
+[node name="MarginContainer" type="MarginContainer" parent="PopUpMenu/BaseMenuScreenContainer/BaseMenuScreen/NinePatchRect" unique_id=780135425]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="AllButtonContainer" type="VBoxContainer" parent="PopUpMenu/BaseMenuScreenContainer/BaseMenuScreen/NinePatchRect/MarginContainer" unique_id=382678606]
+layout_mode = 2
+
+[node name="SaveButton" type="Button" parent="PopUpMenu/BaseMenuScreenContainer/BaseMenuScreen/NinePatchRect/MarginContainer/AllButtonContainer" unique_id=1661817773]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/icon_max_width = 50
+icon = ExtResource("3_dduil")
+
+[node name="Seperator" type="Control" parent="PopUpMenu/BaseMenuScreenContainer" unique_id=1731977828]
+layout_mode = 2
