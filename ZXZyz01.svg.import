@@ -2,12 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dvrwptoggubol"
-valid=false
+uid="uid://elhbmsxbs87c"
+path="res://.godot/imported/ZXZyz01.svg-4af2f65801b5ea9e83dd86da97562e88.ctex"
+metadata={
+"vram_texture": false
+}
 
 [deps]
 
-source_file="res://icon.svg"
+source_file="res://ZXZyz01.svg"
+dest_files=["res://.godot/imported/ZXZyz01.svg-4af2f65801b5ea9e83dd86da97562e88.ctex"]
 
 [params]
 
