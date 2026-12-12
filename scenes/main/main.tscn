@@ -17,7 +17,6 @@ player_template = ExtResource("2_l3cfh")
 [node name="World" parent="." unique_id=1133173631 instance=ExtResource("1_hyk8p")]
 editor_description = "all the terrain and in game element that should be replicated between peers
 "
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.4149978)
 
 [node name="Replicated" type="Node" parent="." unique_id=1918372972]
 editor_description = "Container for everything that replicate by the server
